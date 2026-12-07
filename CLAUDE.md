@@ -7,6 +7,14 @@ who owes who, chip denominations, seat draws, and per-player stats.
 IIFE. No build step, no framework, no package manager, no dependencies. Do not
 add any — the whole point is that the file can be edited and pushed from a phone.
 
+The repo also serves **`rta.html`** at
+<https://royalfissh.github.io/Poker/rta.html> — the Home Game RTA, a separate
+single-file study tool (preflop charts, an equity and pot-odds advisor, drills).
+It shares no code and no storage with the ledger, follows the same one-file
+vanilla-JS rule, and deploys the same way. Its only outside load is the IBM Plex
+webfont from Google Fonts. **Everything below this point describes
+`index.html`.**
+
 ## Deploy
 
 The repo *is* the site: GitHub Pages serves `main` at
